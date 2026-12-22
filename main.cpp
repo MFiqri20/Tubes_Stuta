@@ -39,7 +39,7 @@ int main()
                     int adminChoice = 0;
                     do
                     {
-                        std::cout << "\n==== MENU ADMIN ====\n";
+                        std::cout << "\n==== MENU ADMIN ====\n"; //ADMIN MENU
                         std::cout << "1. Tambah Agent\n";
                         std::cout << "2. Delete Agent\n";
                         std::cout << "3. Tambah Player\n";
